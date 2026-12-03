@@ -28,5 +28,15 @@
     "bildbreite": 540,
     "symbol": true,
     "webapp": true
+  },
+  {
+    "kurz": "durchblick",
+    "repo": "einherjer2711/durchblick-game",
+    "apk": "Durchblick.apk",
+    "fingerabdruck": "EF:65:D0:45:5E:99:68:C1:D5:89:28:21:42:63:39:8F:9D:B7:F9:78:1B:2B:42:01:B1:7A:32:13:87:DE:9C:D0",
+    "bilder": "bild-de-*.png",
+    "bildbreite": 540,
+    "symbol": true,
+    "webapp": true
   }
 ]
