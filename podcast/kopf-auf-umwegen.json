@@ -1,0 +1,649 @@
+{
+ "_hinweis": "Folgenliste des Podcasts. Daraus baut .github/scripts/podcast.py beim Veröffentlichen Feed und Seiten. Neue Folge = neuer Eintrag in 'folgen'. 'erscheint' ist Wiener Zeit; Folgen mit Datum in der Zukunft erscheinen erst dann. 'guid' und 'audio' nie ändern (bei neu gebauter Datei neuen Dateinamen in 'audio', GUID bleibt).",
+ "show": {
+  "titel": "Kopf auf Umwegen",
+  "untertitel": "Verblüffendes aus der echten Welt, auf Umwegen erzählt",
+  "beschreibung": "Es gibt Menschen, die nie sagen würden, dass etwas links oder rechts liegt. Kraken schmecken mit ihren Saugnäpfen. Und bei Olympia ist ein Marathonläufer einmal ein gutes Stück mit dem Auto gefahren. „Kopf auf Umwegen“ erzählt solche Geschichten aus der echten Welt, jede Folge rund zwanzig Minuten lang. Nie auf dem direkten Weg, sondern über die Umwege, auf denen das Verblüffende liegt. Zum Staunen und Lachen, und danach siehst du die Welt ein bisschen anders. Für Jugendliche und alle, die neugierig geblieben sind. Text, Stimme und Musik dieses Podcasts sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+  "sprache": "de",
+  "autor": "pastfive",
+  "email": "hello@pastfive.app",
+  "kategorie": "Science",
+  "explicit": false,
+  "typ": "episodic",
+  "copyright": "© 2026 pastfive",
+  "kurz": "kopf-auf-umwegen",
+  "cover": "kopf-auf-umwegen/show.jpg",
+  "abo": {
+   "apple": "",
+   "spotify": "",
+   "amazon": ""
+  },
+  "ki_hinweis": "Text, Stimme und Musik dieses Podcasts sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft."
+ },
+ "folgen": [
+  {
+   "nummer": 1,
+   "titel": "Die Menschen ohne Links",
+   "erscheint": "2026-12-20T07:00",
+   "guid": "kopf-auf-umwegen-folge-01",
+   "audio": "kopf-auf-umwegen/folge-01.mp3",
+   "dateigroesse_bytes": 28159536,
+   "dauer_sekunden": 1170,
+   "cover": "kopf-auf-umwegen/folge-01.jpg",
+   "beschreibung": "In Nordaustralien leben Menschen, die nie sagen würden, dass etwas links von dir liegt. Sie denken in Himmelsrichtungen, sogar wenn sie sich begrüßen. Eine Fünfjährige von dort zeigt blind nach Norden, während Professoren in alle Richtungen deuten. Und Menschenaffen sehen die Welt eher wie sie als wie wir. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>In Nordaustralien leben Menschen, die nie sagen würden, dass etwas links von dir liegt. Sie denken in Himmelsrichtungen, sogar wenn sie sich begrüßen. Eine Fünfjährige von dort zeigt blind nach Norden, während Professoren in alle Richtungen deuten. Und Menschenaffen sehen die Welt eher wie sie als wie wir.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:36 Das südöstliche Bein</li><li>04:53 Das Boot, das immer nach Westen kippt</li><li>09:53 Wer ist hier eigentlich normal?</li><li>14:57 Der echte Kompass im Kopf</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://www.npr.org/transcripts/581657754\">NPR: Interview mit Lera Boroditsky über Sprache und Denken</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC1859970\">Haun u. a. 2006, PNAS: Becher-Spiel mit Kindern und Menschenaffen</a></li><li><a href=\"https://www.sciencedaily.com/releases/2006/06/060613185239.htm\">ScienceDaily: Die Aymara und die Zukunft hinter dem Rücken</a></li><li><a href=\"https://www.nobelprize.org/prizes/medicine/2014/press-release\">Nobelpreis Medizin 2014: Das innere Navigationssystem</a></li><li><a href=\"https://www.ucl.ac.uk/news/2022/mar/growing-rural-or-suburban-areas-improves-spatial-navigation\">UCL: Sea Hero Quest und der Orientierungssinn</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:36",
+     "titel": "Das südöstliche Bein"
+    },
+    {
+     "zeit": "04:53",
+     "titel": "Das Boot, das immer nach Westen kippt"
+    },
+    {
+     "zeit": "09:53",
+     "titel": "Wer ist hier eigentlich normal?"
+    },
+    {
+     "zeit": "14:57",
+     "titel": "Der echte Kompass im Kopf"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "NPR: Interview mit Lera Boroditsky über Sprache und Denken",
+     "url": "https://www.npr.org/transcripts/581657754"
+    },
+    {
+     "titel": "Haun u. a. 2006, PNAS: Becher-Spiel mit Kindern und Menschenaffen",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1859970"
+    },
+    {
+     "titel": "ScienceDaily: Die Aymara und die Zukunft hinter dem Rücken",
+     "url": "https://www.sciencedaily.com/releases/2006/06/060613185239.htm"
+    },
+    {
+     "titel": "Nobelpreis Medizin 2014: Das innere Navigationssystem",
+     "url": "https://www.nobelprize.org/prizes/medicine/2014/press-release"
+    },
+    {
+     "titel": "UCL: Sea Hero Quest und der Orientierungssinn",
+     "url": "https://www.ucl.ac.uk/news/2022/mar/growing-rural-or-suburban-areas-improves-spatial-navigation"
+    }
+   ]
+  },
+  {
+   "nummer": 2,
+   "titel": "Der Krake",
+   "erscheint": "2026-12-20T07:01",
+   "guid": "kopf-auf-umwegen-folge-02",
+   "audio": "kopf-auf-umwegen/folge-02.mp3",
+   "dateigroesse_bytes": 29357912,
+   "dauer_sekunden": 1220,
+   "cover": "kopf-auf-umwegen/folge-02.jpg",
+   "beschreibung": "Ein Krake lernt seine Eltern nie kennen, niemand bringt ihm etwas bei, und meist wird er nicht einmal zwei Jahre alt. Trotzdem gehört er zu den klügsten Tieren der Welt. Er schmeckt mit den Saugnäpfen, erkennt Menschen wieder und verteilt bei der gemeinsamen Jagd Fausthiebe an Fische. Wie passt das zusammen? Die Antwort liegt rund 275 Millionen Jahre zurück. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Ein Krake lernt seine Eltern nie kennen, niemand bringt ihm etwas bei, und meist wird er nicht einmal zwei Jahre alt. Trotzdem gehört er zu den klügsten Tieren der Welt. Er schmeckt mit den Saugnäpfen, erkennt Menschen wieder und verteilt bei der gemeinsamen Jagd Fausthiebe an Fische. Wie passt das zusammen? Die Antwort liegt rund 275 Millionen Jahre zurück.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:32 Wer denkt hier eigentlich?</li><li>05:24 Die Beweise</li><li>10:12 Tarnen, täuschen, träumen</li><li>15:01 Schlau werden, jung sterben</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html\">Natural History Museum London: Acht Überraschungen bei Kraken</a></li><li><a href=\"https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/\">Harvard Gazette: Schmecken und Tasten mit den Saugnäpfen</a></li><li><a href=\"https://www.nationalgeographic.com/animals/article/160414-inky-octopus-escapes-intelligence\">National Geographic: Inkys Flucht aus dem Aquarium</a></li><li><a href=\"https://www.sydney.edu.au/news-opinion/news/2022/11/10/octopuses-witnessed-hurling-silt-shells-and-algae.html\">University of Sydney: Kraken werfen mit Schlamm und Muscheln</a></li><li><a href=\"https://www.eurekalert.org/news-releases/998944\">EurekAlert/MBARI: Der Octopus Garden in der Tiefsee</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:32",
+     "titel": "Wer denkt hier eigentlich?"
+    },
+    {
+     "zeit": "05:24",
+     "titel": "Die Beweise"
+    },
+    {
+     "zeit": "10:12",
+     "titel": "Tarnen, täuschen, träumen"
+    },
+    {
+     "zeit": "15:01",
+     "titel": "Schlau werden, jung sterben"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Natural History Museum London: Acht Überraschungen bei Kraken",
+     "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html"
+    },
+    {
+     "titel": "Harvard Gazette: Schmecken und Tasten mit den Saugnäpfen",
+     "url": "https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/"
+    },
+    {
+     "titel": "National Geographic: Inkys Flucht aus dem Aquarium",
+     "url": "https://www.nationalgeographic.com/animals/article/160414-inky-octopus-escapes-intelligence"
+    },
+    {
+     "titel": "University of Sydney: Kraken werfen mit Schlamm und Muscheln",
+     "url": "https://www.sydney.edu.au/news-opinion/news/2022/11/10/octopuses-witnessed-hurling-silt-shells-and-algae.html"
+    },
+    {
+     "titel": "EurekAlert/MBARI: Der Octopus Garden in der Tiefsee",
+     "url": "https://www.eurekalert.org/news-releases/998944"
+    }
+   ]
+  },
+  {
+   "nummer": 3,
+   "titel": "Tonspur der Nacht",
+   "erscheint": "2026-12-20T07:02",
+   "guid": "kopf-auf-umwegen-folge-03",
+   "audio": "kopf-auf-umwegen/folge-03.mp3",
+   "dateigroesse_bytes": 29540697,
+   "dauer_sekunden": 1228,
+   "cover": "kopf-auf-umwegen/folge-03.jpg",
+   "beschreibung": "Über deinem Kopf brüllen nachts Fledermäuse lauter als ein Rockkonzert, und du hörst nichts davon. Diese Folge dreht den Ton auf: Motten mit Störsendern, Pflanzen mit Echo-Spiegeln, Paradeiser, die vor Durst knacken, und Ratten, die beim Kitzeln lachen. Am Ende geht es um dein eigenes Gehör, das noch Töne hört, die Erwachsenen längst entgehen. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Über deinem Kopf brüllen nachts Fledermäuse lauter als ein Rockkonzert, und du hörst nichts davon. Diese Folge dreht den Ton auf: Motten mit Störsendern, Pflanzen mit Echo-Spiegeln, Paradeiser, die vor Durst knacken, und Ratten, die beim Kitzeln lachen. Am Ende geht es um dein eigenes Gehör, das noch Töne hört, die Erwachsenen längst entgehen.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:33 Die lautesten Schreier der Nacht</li><li>05:18 Mithörer und Störsender</li><li>10:26 Pflanzen, Ratten und Babysprache</li><li>15:50 Dein eigenes Gehör</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2323577\">Surlykke &amp; Kalko 2008, PLOS ONE: Wie laut Fledermäuse rufen</a></li><li><a href=\"https://www.bristol.ac.uk/news/2018/november/moths.html\">Universität Bristol: Falterpelz schluckt Ultraschall</a></li><li><a href=\"https://www.bristol.ac.uk/news/2011/7807.html\">Universität Bristol: Eine Pflanze mit Echo-Spiegel</a></li><li><a href=\"https://www.scientificamerican.com/article/rats-laugh-but-not-like-human/\">Scientific American: Ratten lachen</a></li><li><a href=\"https://stri.si.edu/node/28394\">Smithsonian Tropical Research Institute: Brabbelnde Fledermausjunge</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:33",
+     "titel": "Die lautesten Schreier der Nacht"
+    },
+    {
+     "zeit": "05:18",
+     "titel": "Mithörer und Störsender"
+    },
+    {
+     "zeit": "10:26",
+     "titel": "Pflanzen, Ratten und Babysprache"
+    },
+    {
+     "zeit": "15:50",
+     "titel": "Dein eigenes Gehör"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Surlykke & Kalko 2008, PLOS ONE: Wie laut Fledermäuse rufen",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323577"
+    },
+    {
+     "titel": "Universität Bristol: Falterpelz schluckt Ultraschall",
+     "url": "https://www.bristol.ac.uk/news/2018/november/moths.html"
+    },
+    {
+     "titel": "Universität Bristol: Eine Pflanze mit Echo-Spiegel",
+     "url": "https://www.bristol.ac.uk/news/2011/7807.html"
+    },
+    {
+     "titel": "Scientific American: Ratten lachen",
+     "url": "https://www.scientificamerican.com/article/rats-laugh-but-not-like-human/"
+    },
+    {
+     "titel": "Smithsonian Tropical Research Institute: Brabbelnde Fledermausjunge",
+     "url": "https://stri.si.edu/node/28394"
+    }
+   ]
+  },
+  {
+   "nummer": 4,
+   "titel": "Schummeln bei Olympia",
+   "erscheint": "2026-12-20T07:03",
+   "guid": "kopf-auf-umwegen-folge-04",
+   "audio": "kopf-auf-umwegen/folge-04.mp3",
+   "dateigroesse_bytes": 29532985,
+   "dauer_sekunden": 1228,
+   "cover": "kopf-auf-umwegen/folge-04.jpg",
+   "beschreibung": "Bei Olympia gab es einen Preis, den niemand wollte: eine Bronzestatue, bezahlt vom eigenen Strafgeld, mit dem eigenen Namen auf dem Sockel. Diese Folge vergibt ihn neu, an die dreistesten Schummler aus fast dreitausend Jahren. Nominiert sind Abkürzer, Verkleidete, Bestecher und Tüftler. Der Hauptpreis geht an einen Kaiser. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Bei Olympia gab es einen Preis, den niemand wollte: eine Bronzestatue, bezahlt vom eigenen Strafgeld, mit dem eigenen Namen auf dem Sockel. Diese Folge vergibt ihn neu, an die dreistesten Schummler aus fast dreitausend Jahren. Nominiert sind Abkürzer, Verkleidete, Bestecher und Tüftler. Der Hauptpreis geht an einen Kaiser.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:38 Kategorie Abkürzung</li><li>05:41 Kategorie Verkleidung</li><li>10:24 Kategorie Bestechung</li><li>15:11 Technik und der Hauptpreis</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://en.wikipedia.org/wiki/Zanes_of_Olympia\">Wikipedia: Die Zanes von Olympia</a></li><li><a href=\"https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/\">Smithsonian Magazine: Der Marathon von 1904</a></li><li><a href=\"https://en.wikipedia.org/wiki/Kallipateira\">Wikipedia: Kallipateira</a></li><li><a href=\"https://www.olympedia.org/definitions/111\">Olympedia: Bestechungsskandal um Salt Lake City</a></li><li><a href=\"https://en.wikipedia.org/wiki/Boris_Onyshchenko\">Wikipedia: Boris Onischtschenko</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:38",
+     "titel": "Kategorie Abkürzung"
+    },
+    {
+     "zeit": "05:41",
+     "titel": "Kategorie Verkleidung"
+    },
+    {
+     "zeit": "10:24",
+     "titel": "Kategorie Bestechung"
+    },
+    {
+     "zeit": "15:11",
+     "titel": "Technik und der Hauptpreis"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Die Zanes von Olympia",
+     "url": "https://en.wikipedia.org/wiki/Zanes_of_Olympia"
+    },
+    {
+     "titel": "Smithsonian Magazine: Der Marathon von 1904",
+     "url": "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/"
+    },
+    {
+     "titel": "Wikipedia: Kallipateira",
+     "url": "https://en.wikipedia.org/wiki/Kallipateira"
+    },
+    {
+     "titel": "Olympedia: Bestechungsskandal um Salt Lake City",
+     "url": "https://www.olympedia.org/definitions/111"
+    },
+    {
+     "titel": "Wikipedia: Boris Onischtschenko",
+     "url": "https://en.wikipedia.org/wiki/Boris_Onyshchenko"
+    }
+   ]
+  },
+  {
+   "nummer": 5,
+   "titel": "DKT",
+   "erscheint": "2026-12-20T07:04",
+   "guid": "kopf-auf-umwegen-folge-05",
+   "audio": "kopf-auf-umwegen/folge-05.mp3",
+   "dateigroesse_bytes": 28894405,
+   "dauer_sekunden": 1201,
+   "cover": "kopf-auf-umwegen/folge-05.jpg",
+   "beschreibung": "Wer hat DKT erfunden? Diese Folge reist rückwärts durch die Zeit, vom Wohnzimmertisch in Wien über Amerika und England bis zu den Römern und zu Hirten, die vor rund viertausend Jahren Spielfelder in einen Fels geschlagen haben. Unterwegs triffst du eine vergessene Erfinderin, Geheimagenten und schiefe Würfel. Nur einen wirklich ehrlichen Spieler triffst du fast nie. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Wer hat DKT erfunden? Diese Folge reist rückwärts durch die Zeit, vom Wohnzimmertisch in Wien über Amerika und England bis zu den Römern und zu Hirten, die vor rund viertausend Jahren Spielfelder in einen Fels geschlagen haben. Unterwegs triffst du eine vergessene Erfinderin, Geheimagenten und schiefe Würfel. Nur einen wirklich ehrlichen Spieler triffst du fast nie.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:32 Wien und Berlin</li><li>05:06 Amerika und England</li><li>10:08 Mittelalter und Römer</li><li>15:03 Bronzezeit und Auflösung</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://de.wikipedia.org/wiki/DKT_%E2%80%93_Das_kaufm%C3%A4nnische_Talent\">Wikipedia: DKT – Das kaufmännische Talent</a></li><li><a href=\"https://publicdomainreview.org/collection/the-landlords-game/\">Public Domain Review: The Landlord’s Game von Lizzie Magie</a></li><li><a href=\"https://www.smithsonianmag.com/arts-culture/monopoly-was-designed-teach-99-about-income-inequality-180953630/\">Smithsonian Magazine: Wofür Monopoly ursprünglich gedacht war</a></li><li><a href=\"https://www.ucdavis.edu/news/its-not-how-you-play-game-how-dice\">UC Davis: Wie sich Würfel verändert haben</a></li><li><a href=\"https://www.universiteitleiden.nl/en/news/2026/02/researchers-crack-the-rules-of-unknown-board-game-from-the-roman-period\">Universität Leiden: Regeln eines römischen Brettspiels entschlüsselt</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p><p>Kein offizielles Produkt von Piatnik oder Hasbro. DKT und Monopoly sind Marken ihrer Inhaber.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:32",
+     "titel": "Wien und Berlin"
+    },
+    {
+     "zeit": "05:06",
+     "titel": "Amerika und England"
+    },
+    {
+     "zeit": "10:08",
+     "titel": "Mittelalter und Römer"
+    },
+    {
+     "zeit": "15:03",
+     "titel": "Bronzezeit und Auflösung"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: DKT – Das kaufmännische Talent",
+     "url": "https://de.wikipedia.org/wiki/DKT_%E2%80%93_Das_kaufm%C3%A4nnische_Talent"
+    },
+    {
+     "titel": "Public Domain Review: The Landlord’s Game von Lizzie Magie",
+     "url": "https://publicdomainreview.org/collection/the-landlords-game/"
+    },
+    {
+     "titel": "Smithsonian Magazine: Wofür Monopoly ursprünglich gedacht war",
+     "url": "https://www.smithsonianmag.com/arts-culture/monopoly-was-designed-teach-99-about-income-inequality-180953630/"
+    },
+    {
+     "titel": "UC Davis: Wie sich Würfel verändert haben",
+     "url": "https://www.ucdavis.edu/news/its-not-how-you-play-game-how-dice"
+    },
+    {
+     "titel": "Universität Leiden: Regeln eines römischen Brettspiels entschlüsselt",
+     "url": "https://www.universiteitleiden.nl/en/news/2026/02/researchers-crack-the-rules-of-unknown-board-game-from-the-roman-period"
+    }
+   ]
+  },
+  {
+   "nummer": 6,
+   "titel": "Flaggen-Geheimnisse",
+   "erscheint": "2026-12-20T07:05",
+   "guid": "kopf-auf-umwegen-folge-06",
+   "audio": "kopf-auf-umwegen/folge-06.mp3",
+   "dateigroesse_bytes": 28901268,
+   "dauer_sekunden": 1201,
+   "cover": "kopf-auf-umwegen/folge-06.jpg",
+   "beschreibung": "Eine Flagge ist nur ein Stück Stoff. Trotzdem wird sie über Nacht genäht, hat Benimmregeln, wird bei einer kleinen Panne zum Weltskandal und am Ende würdevoll verabschiedet. Diese Folge erzählt den Lebenslauf einer Flagge und sucht nebenbei nach einem Stern, der spurlos verschwunden ist. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Eine Flagge ist nur ein Stück Stoff. Trotzdem wird sie über Nacht genäht, hat Benimmregeln, wird bei einer kleinen Panne zum Weltskandal und am Ende würdevoll verabschiedet. Diese Folge erzählt den Lebenslauf einer Flagge und sucht nebenbei nach einem Stern, der spurlos verschwunden ist.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:33 Geburt</li><li>05:19 Alltag und Benimmregeln</li><li>10:12 Pannen</li><li>14:40 Ende und Auflösung</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://www.canada.ca/en/canadian-heritage/services/flag-canada-history/whos-who.html\">Regierung von Kanada: Wer die Ahornblatt-Flagge entworfen hat</a></li><li><a href=\"https://nzhistory.govt.nz/politics/flags-of-new-zealand/flag-referenda\">NZ History: Die Flaggen-Abstimmungen in Neuseeland</a></li><li><a href=\"https://goethe.de/prj/mis/en/mit/21902211.html\">Goethe-Institut: Die Erfindung der Farbe Lila</a></li><li><a href=\"https://www.olympedia.org/editions/5\">Olympedia: Die Spiele von London 1908</a></li><li><a href=\"https://www.smithsonianmag.com/history/when-collectors-cut-off-pieces-star-spangled-banner-keepsakes-180951436/\">Smithsonian Magazine: Wie Stücke der Star-Spangled Banner verschwanden</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:33",
+     "titel": "Geburt"
+    },
+    {
+     "zeit": "05:19",
+     "titel": "Alltag und Benimmregeln"
+    },
+    {
+     "zeit": "10:12",
+     "titel": "Pannen"
+    },
+    {
+     "zeit": "14:40",
+     "titel": "Ende und Auflösung"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Regierung von Kanada: Wer die Ahornblatt-Flagge entworfen hat",
+     "url": "https://www.canada.ca/en/canadian-heritage/services/flag-canada-history/whos-who.html"
+    },
+    {
+     "titel": "NZ History: Die Flaggen-Abstimmungen in Neuseeland",
+     "url": "https://nzhistory.govt.nz/politics/flags-of-new-zealand/flag-referenda"
+    },
+    {
+     "titel": "Goethe-Institut: Die Erfindung der Farbe Lila",
+     "url": "https://goethe.de/prj/mis/en/mit/21902211.html"
+    },
+    {
+     "titel": "Olympedia: Die Spiele von London 1908",
+     "url": "https://www.olympedia.org/editions/5"
+    },
+    {
+     "titel": "Smithsonian Magazine: Wie Stücke der Star-Spangled Banner verschwanden",
+     "url": "https://www.smithsonianmag.com/history/when-collectors-cut-off-pieces-star-spangled-banner-keepsakes-180951436/"
+    }
+   ]
+  },
+  {
+   "nummer": 7,
+   "titel": "Baumhäuser",
+   "erscheint": "2026-12-20T07:06",
+   "guid": "kopf-auf-umwegen-folge-07",
+   "audio": "kopf-auf-umwegen/folge-07.mp3",
+   "dateigroesse_bytes": 27568728,
+   "dauer_sekunden": 1146,
+   "cover": "kopf-auf-umwegen/folge-07.jpg",
+   "beschreibung": "Die verrücktesten Baumhäuser hat niemand gezimmert. Sie wurden gezüchtet, sie leben, und sie werden jedes Jahr stärker statt morsch. Von Brücken aus lebenden Wurzeln, an denen mehrere Generationen bauen, über Sessel, die am Baum wachsen, bis zu einer Linde mit Tanzboden in der Krone: Diese Folge besucht die schnellste und die langsamste Baustelle der Welt. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Die verrücktesten Baumhäuser hat niemand gezimmert. Sie wurden gezüchtet, sie leben, und sie werden jedes Jahr stärker statt morsch. Von Brücken aus lebenden Wurzeln, an denen mehrere Generationen bauen, über Sessel, die am Baum wachsen, bis zu einer Linde mit Tanzboden in der Krone: Diese Folge besucht die schnellste und die langsamste Baustelle der Welt.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:40 Schnell gebaut, hoch geschwindelt</li><li>05:21 Die Brücke, die stärker wird</li><li>09:51 Bäume in Form</li><li>14:32 Tanzen und beten im Baum</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://www.nationalgeographic.com/science/article/how-orangutan-engineers-build-safe-and-comfortable-treetop-beds\">National Geographic: Wie Orang-Utans ihre Nester bauen</a></li><li><a href=\"https://www.nature.com/articles/s41598-019-48652-w\">Ludwig u. a. 2019, Scientific Reports: Lebende Wurzelbrücken in Meghalaya</a></li><li><a href=\"https://en.wikipedia.org/wiki/Axel_Erlandson\">Wikipedia: Axel Erlandson und sein Baumzirkus</a></li><li><a href=\"https://www.baunetzwissen.de/stadt--und-dachbegruenung/fachwissen/grundlagen/baubotanik-8338408\">Baunetz Wissen: Baubotanik und der Platanenkubus</a></li><li><a href=\"https://de.wikipedia.org/wiki/Tanzlinde\">Wikipedia: Tanzlinde</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:40",
+     "titel": "Schnell gebaut, hoch geschwindelt"
+    },
+    {
+     "zeit": "05:21",
+     "titel": "Die Brücke, die stärker wird"
+    },
+    {
+     "zeit": "09:51",
+     "titel": "Bäume in Form"
+    },
+    {
+     "zeit": "14:32",
+     "titel": "Tanzen und beten im Baum"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "National Geographic: Wie Orang-Utans ihre Nester bauen",
+     "url": "https://www.nationalgeographic.com/science/article/how-orangutan-engineers-build-safe-and-comfortable-treetop-beds"
+    },
+    {
+     "titel": "Ludwig u. a. 2019, Scientific Reports: Lebende Wurzelbrücken in Meghalaya",
+     "url": "https://www.nature.com/articles/s41598-019-48652-w"
+    },
+    {
+     "titel": "Wikipedia: Axel Erlandson und sein Baumzirkus",
+     "url": "https://en.wikipedia.org/wiki/Axel_Erlandson"
+    },
+    {
+     "titel": "Baunetz Wissen: Baubotanik und der Platanenkubus",
+     "url": "https://www.baunetzwissen.de/stadt--und-dachbegruenung/fachwissen/grundlagen/baubotanik-8338408"
+    },
+    {
+     "titel": "Wikipedia: Tanzlinde",
+     "url": "https://de.wikipedia.org/wiki/Tanzlinde"
+    }
+   ]
+  },
+  {
+   "nummer": 8,
+   "titel": "Muscheln",
+   "erscheint": "2026-12-20T07:07",
+   "guid": "kopf-auf-umwegen-folge-08",
+   "audio": "kopf-auf-umwegen/folge-08.mp3",
+   "dateigroesse_bytes": 26052851,
+   "dauer_sekunden": 1083,
+   "cover": "kopf-auf-umwegen/folge-08.jpg",
+   "beschreibung": "Wie pflanzt sich ein Tier ohne Kopf und ohne Beine fort, und wie kommt der Nachwuchs an neue Orte? Manche Muscheln lassen dafür einen Teil ihres Körpers aussehen wie einen kleinen Fisch. Schnappt ein echter Fisch zu, nimmt er die Muschellarven mit. Dazu gibt es Kleber mit Metall darin und eine Muschel, die über fünfhundert Jahre alt wurde. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Wie pflanzt sich ein Tier ohne Kopf und ohne Beine fort, und wie kommt der Nachwuchs an neue Orte? Manche Muscheln lassen dafür einen Teil ihres Körpers aussehen wie einen kleinen Fisch. Schnappt ein echter Fisch zu, nimmt er die Muschellarven mit. Dazu gibt es Kleber mit Metall darin und eine Muschel, die über fünfhundert Jahre alt wurde.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:31 Ohne Kopf und ohne Beine</li><li>05:05 Das Fisch-Taxi</li><li>09:21 Die Anglerinnen</li><li>13:48 Perlen und ein Rekord</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://naturschutzbund.at/vielfaltleben-schutzprojekte/articles/schutzprojekt-flussperlmuschel.html\">Naturschutzbund Österreich: Schutz der Flussperlmuschel</a></li><li><a href=\"https://www.lss.ls.tum.de/fileadmin/w00bds/aquasys/upload/Muschelkoordination/Artensteckbriefe/Merkblatt_Flussperlmuschel.pdf\">Bayerisches Landesamt für Umwelt und TU München: Merkblatt Flussperlmuschel</a></li><li><a href=\"https://www.mcgill.ca/newsroom/node/278006\">McGill University: Wie Muscheln ihren Kleber bauen</a></li><li><a href=\"https://www.discoverwildlife.com/animal-facts/insects-invertebrates/facts-about-pearls\">Discover Wildlife: Wie Perlen wirklich entstehen</a></li><li><a href=\"https://en.wikipedia.org/wiki/Lampsilis\">Wikipedia: Lampsilis</a></li><li><a href=\"https://en.wikipedia.org/wiki/Ming_(clam)\">Wikipedia: Ming (Muschel)</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:31",
+     "titel": "Ohne Kopf und ohne Beine"
+    },
+    {
+     "zeit": "05:05",
+     "titel": "Das Fisch-Taxi"
+    },
+    {
+     "zeit": "09:21",
+     "titel": "Die Anglerinnen"
+    },
+    {
+     "zeit": "13:48",
+     "titel": "Perlen und ein Rekord"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Naturschutzbund Österreich: Schutz der Flussperlmuschel",
+     "url": "https://naturschutzbund.at/vielfaltleben-schutzprojekte/articles/schutzprojekt-flussperlmuschel.html"
+    },
+    {
+     "titel": "Bayerisches Landesamt für Umwelt und TU München: Merkblatt Flussperlmuschel",
+     "url": "https://www.lss.ls.tum.de/fileadmin/w00bds/aquasys/upload/Muschelkoordination/Artensteckbriefe/Merkblatt_Flussperlmuschel.pdf"
+    },
+    {
+     "titel": "McGill University: Wie Muscheln ihren Kleber bauen",
+     "url": "https://www.mcgill.ca/newsroom/node/278006"
+    },
+    {
+     "titel": "Discover Wildlife: Wie Perlen wirklich entstehen",
+     "url": "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/facts-about-pearls"
+    },
+    {
+     "titel": "Wikipedia: Lampsilis",
+     "url": "https://en.wikipedia.org/wiki/Lampsilis"
+    },
+    {
+     "titel": "Wikipedia: Ming (Muschel)",
+     "url": "https://en.wikipedia.org/wiki/Ming_(clam)"
+    }
+   ]
+  },
+  {
+   "nummer": 9,
+   "titel": "Schokolade",
+   "erscheint": "2026-12-20T07:08",
+   "guid": "kopf-auf-umwegen-folge-09",
+   "audio": "kopf-auf-umwegen/folge-09.mp3",
+   "dateigroesse_bytes": 28049531,
+   "dauer_sekunden": 1166,
+   "cover": "kopf-auf-umwegen/folge-09.jpg",
+   "beschreibung": "Schokolade ist so gebaut, dass sie bei ungefähr 34 Grad schmilzt: fest im Regal, weich genau in deinem Mund. Bis es so weit war, brauchte es winzige Mücken, Hefen, Bohnen als Geld und Fälscher, die Bohnen aus Wachs nachmachten. Eine Reise von der Blüte am Baumstamm bis zu den Kristallen in deiner Tafel. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Schokolade ist so gebaut, dass sie bei ungefähr 34 Grad schmilzt: fest im Regal, weich genau in deinem Mund. Bis es so weit war, brauchte es winzige Mücken, Hefen, Bohnen als Geld und Fälscher, die Bohnen aus Wachs nachmachten. Eine Reise von der Blüte am Baumstamm bis zu den Kristallen in deiner Tafel.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:39 Der Baum und die Mücke</li><li>05:25 Geld zum Trinken</li><li>10:12 Vom Becher zur Tafel</li><li>14:51 Kristalle im Mund</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://www.snexplores.org/article/blooms-chocolate-tree-are-crazy-hard-pollinate\">Science News Explores: Warum Kakaoblüten schwer zu bestäuben sind</a></li><li><a href=\"https://www.sciencenews.org/article/ancient-south-americans-tasted-chocolate-1500-years-anyone-else\">Science News: Kakao vor 5.300 Jahren in Ecuador</a></li><li><a href=\"https://www.worldhistory.org/Chocolate_in_Mesoamerica/\">World History Encyclopedia: Schokolade in Mesoamerika</a></li><li><a href=\"https://annex.exploratorium.edu/exploring/exploring_chocolate/choc_2.html\">Exploratorium: Kolumbus und die Kakaobohne</a></li><li><a href=\"https://www.popsci.com/science/why-chocolate-turns-white/\">Popular Science: Warum Schokolade weiß wird</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:39",
+     "titel": "Der Baum und die Mücke"
+    },
+    {
+     "zeit": "05:25",
+     "titel": "Geld zum Trinken"
+    },
+    {
+     "zeit": "10:12",
+     "titel": "Vom Becher zur Tafel"
+    },
+    {
+     "zeit": "14:51",
+     "titel": "Kristalle im Mund"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Science News Explores: Warum Kakaoblüten schwer zu bestäuben sind",
+     "url": "https://www.snexplores.org/article/blooms-chocolate-tree-are-crazy-hard-pollinate"
+    },
+    {
+     "titel": "Science News: Kakao vor 5.300 Jahren in Ecuador",
+     "url": "https://www.sciencenews.org/article/ancient-south-americans-tasted-chocolate-1500-years-anyone-else"
+    },
+    {
+     "titel": "World History Encyclopedia: Schokolade in Mesoamerika",
+     "url": "https://www.worldhistory.org/Chocolate_in_Mesoamerica/"
+    },
+    {
+     "titel": "Exploratorium: Kolumbus und die Kakaobohne",
+     "url": "https://annex.exploratorium.edu/exploring/exploring_chocolate/choc_2.html"
+    },
+    {
+     "titel": "Popular Science: Warum Schokolade weiß wird",
+     "url": "https://www.popsci.com/science/why-chocolate-turns-white/"
+    }
+   ]
+  },
+  {
+   "nummer": 10,
+   "titel": "Der Gummiball",
+   "erscheint": "2026-12-20T07:09",
+   "guid": "kopf-auf-umwegen-folge-10",
+   "audio": "kopf-auf-umwegen/folge-10.mp3",
+   "dateigroesse_bytes": 27143793,
+   "dauer_sekunden": 1128,
+   "cover": "kopf-auf-umwegen/folge-10.jpg",
+   "beschreibung": "Warum springt ein Gummiball eigentlich? Die Antwort beginnt vor 3.600 Jahren im heutigen Mexiko, führt über einen Erfinder im Schuldgefängnis und endet bei winzigen Ketten, die zurück ins Durcheinander wollen. Dazu Squashbälle, die man erst aufwärmen muss, und ein Flummi, nach dem angeblich das größte Football-Spiel der USA benannt ist. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.",
+   "shownotes_html": "<p>Warum springt ein Gummiball eigentlich? Die Antwort beginnt vor 3.600 Jahren im heutigen Mexiko, führt über einen Erfinder im Schuldgefängnis und endet bei winzigen Ketten, die zurück ins Durcheinander wollen. Dazu Squashbälle, die man erst aufwärmen muss, und ein Flummi, nach dem angeblich das größte Football-Spiel der USA benannt ist.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:44 Der Ball aus dem Regenwald</li><li>05:00 Europas Kampf mit dem Gummi</li><li>10:11 Spaghetti im Ball</li><li>14:21 Kälte, Raumfahrt und ein Super Ball</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://cabinetmagazine.org/issues/56/wing.php\">Cabinet Magazine: Ballspieler aus Mexiko am Hof Karls V.</a></li><li><a href=\"https://connecticuthistory.org/charles-goodyear-and-the-vulcanization-of-rubber/\">Connecticut History: Charles Goodyear und das Vulkanisieren</a></li><li><a href=\"https://chem.washington.edu/lecture-demos/entropy-rubber-band\">University of Washington Chemistry: Warum ein Gummiband warm wird</a></li><li><a href=\"https://www.aps.org/apsnews/2001/01/1986-the-challenger-explosion\">American Physical Society: Feynman und das Eiswasser</a></li><li><a href=\"https://en.wikipedia.org/wiki/Mesoamerican_rubber_balls\">Wikipedia: Mesoamerikanische Gummibälle</a></li><li><a href=\"https://en.wikipedia.org/wiki/Super_Ball\">Wikipedia: Super Ball</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:44",
+     "titel": "Der Ball aus dem Regenwald"
+    },
+    {
+     "zeit": "05:00",
+     "titel": "Europas Kampf mit dem Gummi"
+    },
+    {
+     "zeit": "10:11",
+     "titel": "Spaghetti im Ball"
+    },
+    {
+     "zeit": "14:21",
+     "titel": "Kälte, Raumfahrt und ein Super Ball"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Cabinet Magazine: Ballspieler aus Mexiko am Hof Karls V.",
+     "url": "https://cabinetmagazine.org/issues/56/wing.php"
+    },
+    {
+     "titel": "Connecticut History: Charles Goodyear und das Vulkanisieren",
+     "url": "https://connecticuthistory.org/charles-goodyear-and-the-vulcanization-of-rubber/"
+    },
+    {
+     "titel": "University of Washington Chemistry: Warum ein Gummiband warm wird",
+     "url": "https://chem.washington.edu/lecture-demos/entropy-rubber-band"
+    },
+    {
+     "titel": "American Physical Society: Feynman und das Eiswasser",
+     "url": "https://www.aps.org/apsnews/2001/01/1986-the-challenger-explosion"
+    },
+    {
+     "titel": "Wikipedia: Mesoamerikanische Gummibälle",
+     "url": "https://en.wikipedia.org/wiki/Mesoamerican_rubber_balls"
+    },
+    {
+     "titel": "Wikipedia: Super Ball",
+     "url": "https://en.wikipedia.org/wiki/Super_Ball"
+    }
+   ]
+  },
+  {
+   "nummer": 11,
+   "titel": "Die Welt aus Würfeln",
+   "erscheint": "2026-12-20T08:00",
+   "guid": "kopf-auf-umwegen-folge-11",
+   "audio": "kopf-auf-umwegen/folge-11.mp3",
+   "dateigroesse_bytes": 26827001,
+   "dauer_sekunden": 1115,
+   "cover": "kopf-auf-umwegen/folge-11.jpg",
+   "beschreibung": "Aus Blöcken und ein paar einfachen Regeln haben Menschen in Minecraft ein ganzes Land im Maßstab eins zu eins, eine Bibliothek gegen Zensur, echte Parks und sogar einen Computer aus rotem Staub gebaut. Diese Folge erzählt, wie aus einem Fehler beim Schwein der Creeper wurde, wie eine ganze Welt aus einer einzigen Zahl entsteht und wie Fans ein winziges Bild wiederfanden, das lange niemand finden konnte. Du musst dafür nicht selbst spielen. Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft. Kein offizielles Minecraft-Produkt, nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.",
+   "shownotes_html": "<p>Aus Blöcken und ein paar einfachen Regeln haben Menschen in Minecraft ein ganzes Land im Maßstab eins zu eins, eine Bibliothek gegen Zensur, echte Parks und sogar einen Computer aus rotem Staub gebaut. Diese Folge erzählt, wie aus einem Fehler beim Schwein der Creeper wurde, wie eine ganze Welt aus einer einzigen Zahl entsteht und wie Fans ein winziges Bild wiederfanden, das lange niemand finden konnte. Du musst dafür nicht selbst spielen.</p><p>Kapitel</p><ul><li>00:00 Einstieg</li><li>00:38 Ein Fehler namens Creeper</li><li>05:01 Eine Welt aus einer Zahl</li><li>09:28 Die echte Welt in Würfeln</li><li>14:19 Ein Computer aus Staub</li></ul><p>Quellen (Auswahl)</p><ul><li><a href=\"https://en.wikipedia.org/wiki/Creeper_(Minecraft)\">Wikipedia: Creeper (Minecraft)</a></li><li><a href=\"https://gigazine.net/gsc_news/en/20200929-minecraft-pack-png\">Gigazine: Die Suche nach dem pack.png-Bild</a></li><li><a href=\"https://www.guinnessworldrecords.com/world-records/397249-largest-real-world-place-created-in-minecraft-at-full-scale\">Guinness World Records: Dänemark im Maßstab eins zu eins</a></li><li><a href=\"https://www.minecraft.net/en-us/article/uncensored-library\">Minecraft.net: The Uncensored Library</a></li><li><a href=\"https://www.dezeen.com/2017/07/03/minecraft-designed-public-space-more-than-25-developing-countries-un-habitat-block-by-block/\">Dezeen: Block by Block und UN-Habitat</a></li></ul><p>Text, Stimme und Musik dieser Folge sind mit künstlicher Intelligenz entstanden, die Fakten sind von Menschen geprüft.</p><p>Kein offizielles Minecraft-Produkt, nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.</p>",
+   "kapitel": [
+    {
+     "zeit": "00:00",
+     "titel": "Einstieg"
+    },
+    {
+     "zeit": "00:38",
+     "titel": "Ein Fehler namens Creeper"
+    },
+    {
+     "zeit": "05:01",
+     "titel": "Eine Welt aus einer Zahl"
+    },
+    {
+     "zeit": "09:28",
+     "titel": "Die echte Welt in Würfeln"
+    },
+    {
+     "zeit": "14:19",
+     "titel": "Ein Computer aus Staub"
+    }
+   ],
+   "quellen": [
+    {
+     "titel": "Wikipedia: Creeper (Minecraft)",
+     "url": "https://en.wikipedia.org/wiki/Creeper_(Minecraft)"
+    },
+    {
+     "titel": "Gigazine: Die Suche nach dem pack.png-Bild",
+     "url": "https://gigazine.net/gsc_news/en/20200929-minecraft-pack-png"
+    },
+    {
+     "titel": "Guinness World Records: Dänemark im Maßstab eins zu eins",
+     "url": "https://www.guinnessworldrecords.com/world-records/397249-largest-real-world-place-created-in-minecraft-at-full-scale"
+    },
+    {
+     "titel": "Minecraft.net: The Uncensored Library",
+     "url": "https://www.minecraft.net/en-us/article/uncensored-library"
+    },
+    {
+     "titel": "Dezeen: Block by Block und UN-Habitat",
+     "url": "https://www.dezeen.com/2017/07/03/minecraft-designed-public-space-more-than-25-developing-countries-un-habitat-block-by-block/"
+    }
+   ]
+  }
+ ]
+}

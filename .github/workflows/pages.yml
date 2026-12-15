@@ -10,7 +10,12 @@
 #   • bei jeder Änderung auf "main"
 #   • per Knopf: Actions → "Website veröffentlichen" → Run workflow
 #   • von den Spiele-Repos nach jedem Release (Sofort-Anstoß mit HOMEPAGE_TOKEN, siehe ANLEITUNG-WEBSITE.md 3b)
-#   • jede Stunde als Reserve: prüft, ob es eine neue App-Version gibt (sonst passiert nichts)
+#   • jede Stunde als Reserve: prüft, ob es eine neue App-Version gibt oder eine Podcast-Folge
+#     fällig ist (sonst passiert nichts)
+#
+# Podcast „Kopf auf Umwegen“: Feed + Seiten entstehen aus podcast/kopf-auf-umwegen.json
+# (.github/scripts/podcast.py). Eine Folge erscheint, sobald ihre „erscheint“-Zeit erreicht ist –
+# spätestens mit dem nächsten Stundenlauf. MP3s und Cover liegen NICHT hier, sondern auf audio.pastfive.app.
 #
 # Benötigtes Secret (Settings → Secrets and variables → Actions):
 #   GAMES_TOKEN – Fine-grained Token, NUR für die Spiele-Repos aus spiele.json, NUR "Contents: Read-only".
@@ -69,6 +74,11 @@ jobs:
             echo "$KURZ $TAG" >> "$RUNNER_TEMP/tags.txt"
             [ "v$LIVE" = "$TAG" ] || GLEICH=false
           done
+          # Podcast: ist eine neue Folge fällig, die noch nicht im Feed auf der Website steht?
+          FAELLIG=$(python3 .github/scripts/podcast.py --faellig)
+          IM_FEED=$(curl -fsSL "$SITE/kopf-auf-umwegen/feed.xml?t=$(date +%s)" 2>/dev/null | grep -c '<item>' || true)
+          echo "Podcast: $FAELLIG Folge(n) fällig · auf der Website ${IM_FEED:-0}"
+          [ "$FAELLIG" = "${IM_FEED:-0}" ] || GLEICH=false
           echo "have=true" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$GLEICH" = true ]; then
             echo "Nichts Neues – Website bleibt, wie sie ist."
@@ -80,7 +90,13 @@ jobs:
         run: |
           mkdir _site
           # alles außer Anleitungen (.md), Git- und Workflow-Dateien und der Spiele-Liste
-          rsync -a --exclude '.git*' --exclude '_site' --exclude '*.md' --exclude 'spiele.json' ./ _site/
+          rsync -a --exclude '.git*' --exclude '_site' --exclude '*.md' --exclude 'spiele.json' --exclude 'podcast/' ./ _site/
+
+      - name: Podcast bauen (Feed + Seiten, prüft vorher die Dateien auf audio.pastfive.app)
+        if: steps.apps.outputs.skip != 'true'
+        env:
+          PODCAST_DATEIEN_PRUEFEN: '1'
+        run: python3 .github/scripts/podcast.py _site
 
       - name: Spiele holen und prüfen (APK, version.json)
         if: steps.apps.outputs.skip != 'true' && steps.apps.outputs.have == 'true'
