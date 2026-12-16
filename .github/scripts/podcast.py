@@ -98,9 +98,14 @@ def ohne_hinweise(text):
     return re.split(r"\s*(Text, Stimme und Musik|Kein offizielles)", text)[0]
 
 
-def kopf(titel, beschreibung, tiefe, feed=True, extra=""):
+def kopf(titel, beschreibung, tiefe, bild="", extra=""):
     r = "../" * tiefe
-    alt = f'<link rel="alternate" type="application/rss+xml" title="Kopf auf Umwegen" href="{SEITE}/kopf-auf-umwegen/feed.xml">' if feed else ""
+    og = ""
+    if bild:
+        og = (f'\n<meta property="og:title" content="{e(titel)}">'
+              f'\n<meta property="og:description" content="{e(beschreibung)}">'
+              f'\n<meta property="og:image" content="{SEITE}/kopf-auf-umwegen/bilder/{bild}">'
+              '\n<meta property="og:type" content="website">')
     return f"""<!doctype html>
 <html lang="de">
 <head>
@@ -110,14 +115,16 @@ def kopf(titel, beschreibung, tiefe, feed=True, extra=""):
 <meta name="description" content="{e(beschreibung)}">
 <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{r}assets/style.css">
-{alt}{extra}
+<link rel="alternate" type="application/rss+xml" title="Kopf auf Umwegen" href="{SEITE}/kopf-auf-umwegen/feed.xml">{og}{extra}
 </head>
-<body>
+<body class="pod">
 <header class="top"><div class="wrap">
   <a class="brand" href="{r}"><img src="{r}assets/logo.svg" alt="">pastfive</a>
   <nav>
-    <a href="{r}#spiele">Werbefreie Spiele</a>
+    <a href="{r}#spiele"><span class="lg">Werbefreie </span>Spiele</a>
     <a href="{r}kopf-auf-umwegen/" aria-current="page">Podcast</a>
+    <a class="opt" href="{r}kopf-auf-umwegen/#folgen">Alle Folgen</a>
+    <a class="opt" href="#abo">Abonnieren</a>
   </nav>
 </div></header>
 """
@@ -145,17 +152,24 @@ def abo_kasten(show):
     for schluessel, name in (("apple", "Apple Podcasts"), ("spotify", "Spotify"), ("amazon", "Amazon Music")):
         link = show["abo"].get(schluessel)
         if link:
-            knoepfe.append(f'<a class="btn hell" href="{e(link)}">{name}</a>')
-    knoepfe.append(f'<a class="btn hell" href="{e(antenna)}">In AntennaPod öffnen</a>')
+            knoepfe.append(f'<a class="abo-knopf" href="{e(link)}">{name}</a>')
+    knoepfe.append(f'<a class="abo-knopf" href="{e(antenna)}">In AntennaPod öffnen</a>')
     return f"""
-  <section class="download abo" id="abo">
-    <h2>Abonnieren</h2>
-    <p>Mit einem Abo kommt jede neue Folge von selbst in deine Podcast-App.</p>
+<section class="abo" id="abo">
+  <div class="abo-text">
+    <p class="eyebrow">Kostenlos abonnieren</p>
+    <h2>Keine Folge verpassen.</h2>
+    <p>Mit einem Abo kommt jede neue Folge von selbst in deine Podcast-App. Ohne Anmeldung bei uns, ohne Werbung.</p>
+  </div>
+  <div class="abo-wege">
     <div class="abo-knoepfe">{''.join(knoepfe)}</div>
-    <p class="feed-zeile"><span>Feed-Adresse für jede andere Podcast-App:</span>
+    <p class="feed-titel">Feed-Adresse für jede andere Podcast-App</p>
+    <div class="feed-zeile">
       <code id="feed-adresse">{e(feed)}</code>
-      <button class="btn klein" type="button" data-kopieren="feed-adresse">Feed-Adresse kopieren</button></p>
-  </section>
+      <button class="feed-kopieren" type="button" data-kopieren="feed-adresse">Kopieren</button>
+    </div>
+  </div>
+</section>
 """
 
 
@@ -165,40 +179,76 @@ HINWEIS_INHALT = ("<b>Hinweis zu den Inhalten:</b> „Kopf auf Umwegen“ erzäh
                   "Gesundheit oder Recht. Wenn dir ein Fehler auffällt, schreib uns an "
                   '<a href="mailto:hello@pastfive.app">hello@pastfive.app</a>, dann korrigieren wir ihn.')
 
+PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>'
+
+
+def folgen_karte(f, tiefe_bild="", neu=False):
+    n = f["nummer"]
+    return f"""
+    <a class="folge" href="folge-{n:02d}/">
+      <img src="{tiefe_bild}bilder/folge-{n:02d}.webp" alt="" width="600" height="600" loading="lazy">
+      <span class="folge-text">
+        <span class="folge-meta">{'<span class="neu">Neu</span>' if neu else ''}Folge {n} · {dauer_text(f['dauer_sekunden'])}</span>
+        <span class="folge-titel">{e(f['titel'])}</span>
+        <span class="folge-kurz">{e(ohne_hinweise(f['beschreibung']))}</span>
+      </span>
+    </a>"""
+
 
 # ---------------------------------------------------------------- Seiten
 def uebersicht(show, folgen):
-    karten = []
-    for f in reversed(folgen):
-        karten.append(f"""
-      <a class="folge" href="folge-{f['nummer']:02d}/">
-        <img src="bilder/folge-{f['nummer']:02d}.webp" alt="" width="600" height="600" loading="lazy">
-        <span class="folge-text">
-          <span class="folge-meta">Folge {f['nummer']} · {dauer_text(f['dauer_sekunden'])}</span>
-          <b>{e(f['titel'])}</b>
-          <span class="folge-kurz">{e(ohne_hinweise(f['beschreibung']))}</span>
-        </span>
-      </a>""")
+    neu = folgen[-1]
+    n_neu = neu["nummer"]
+    karten = "".join(folgen_karte(f, neu=(f is neu)) for f in reversed(folgen))
+    minuten = round(sum(f["dauer_sekunden"] for f in folgen) / len(folgen) / 60)
     return kopf("Kopf auf Umwegen – der Wissens-Podcast von pastfive",
-                show["untertitel"] + ". Kostenlos, ohne Werbung, ohne Tracking.", 1) + f"""
-<main class="wrap">
-  <div class="game-head podcast-head">
-    <img src="bilder/show.webp" alt="Cover von Kopf auf Umwegen" width="600" height="600">
-    <div>
-      <p class="eyebrow">Podcast</p>
+                show["untertitel"] + ". Kostenlos, ohne Werbung, ohne Tracking.", 1, bild="show.webp") + f"""
+<main>
+<section class="pod-hero">
+  <div class="wrap pod-hero-innen">
+    <img class="pod-cover" src="bilder/show.webp" alt="Cover von Kopf auf Umwegen" width="600" height="600">
+    <div class="pod-hero-text">
+      <p class="eyebrow">Der Podcast von pastfive</p>
       <h1>{e(show['titel'])}</h1>
-      <p>{e(show['untertitel'])}</p>
+      <p class="pod-unter">{e(show['untertitel'])}.</p>
+      <ul class="frei dunkel" aria-label="Unser Versprechen"><li><b>✓</b> Kostenlos</li><li><b>✓</b> Ohne Werbung</li><li><b>✓</b> Kein Tracking</li></ul>
+      <div class="pod-aktionen">
+        <a class="btn" href="folge-{n_neu:02d}/">{PLAY} Neueste Folge hören</a>
+        <a class="btn rand" href="#abo">Abonnieren</a>
+      </div>
     </div>
   </div>
-  <ul class="frei links" aria-label="Unser Versprechen"><li><b>✓</b> Kostenlos</li><li><b>✓</b> Ohne Werbung</li><li><b>✓</b> Kein Tracking</li></ul>
-  <p class="lead">{e(ohne_hinweise(show['beschreibung']))}</p>
-{abo_kasten(show)}
-  <h2>Alle Folgen</h2>
-  <div class="folgen">{''.join(karten)}
-  </div>
+</section>
 
-  <p class="note">{e(show['ki_hinweis'])}</p>
-  <p class="note">{HINWEIS_INHALT}</p>
+<section class="wrap pod-teil">
+  <div class="pod-worum">
+    <div>
+      <p class="eyebrow">Worum es geht</p>
+      <p class="lead">{e(ohne_hinweise(show['beschreibung']))}</p>
+    </div>
+    <ul class="fakten">
+      <li><b>{len(folgen)}</b><span>{'Folge' if len(folgen) == 1 else 'Folgen'}</span></li>
+      <li><b>≈ {minuten}</b><span>Minuten pro Folge</span></li>
+      <li><b>So.</b><span>neue Folgen am Sonntag</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap pod-teil" id="folgen">
+  <p class="eyebrow">Alle Folgen</p>
+  <h2>Hör rein, wo du willst.</h2>
+  <p class="pod-tipp">Jede Folge steht für sich – du kannst mit jeder anfangen.</p>
+  <div class="folgen">{karten}
+  </div>
+</section>
+
+<div class="wrap pod-teil">{abo_kasten(show)}
+  <aside class="gut-zu-wissen">
+    <h2>Gut zu wissen</h2>
+    <p>{e(show['ki_hinweis'])}</p>
+    <p>{HINWEIS_INHALT}</p>
+  </aside>
+</div>
 </main>
 """ + fuss(1)
 
@@ -207,7 +257,8 @@ def folgenseite(show, folgen, i):
     f = folgen[i]
     n = f["nummer"]
     kapitel = "".join(
-        f'<li><button type="button" class="zeit" data-sek="{s}">{e(k["zeit"])}</button> {e(k["titel"])}</li>'
+        f'<li data-sek="{s}"><button type="button" class="zeit" data-sek="{s}">'
+        f'<span class="zeit-wert">{e(k["zeit"])}</span><span class="zeit-titel">{e(k["titel"])}</span></button></li>'
         for k, s in zip(f["kapitel"], f["_sek"]))
     quellen = "".join(f'<li><a href="{e(q["url"])}" rel="noopener">{e(q["titel"])}</a></li>'
                       for q in f.get("quellen", []))
@@ -216,26 +267,35 @@ def folgenseite(show, folgen, i):
     nav = []
     if i > 0:
         v = folgen[i - 1]
-        nav.append(f'<a href="../folge-{v["nummer"]:02d}/">← Folge {v["nummer"]}: {e(v["titel"])}</a>')
+        nav.append(f"""<a class="blatt" href="../folge-{v['nummer']:02d}/">
+      <img src="../bilder/folge-{v['nummer']:02d}.webp" alt="" width="600" height="600" loading="lazy">
+      <span><small>← Vorige Folge</small>{e(v['titel'])}</span></a>""")
     if i < len(folgen) - 1:
         w = folgen[i + 1]
-        nav.append(f'<a class="weiter" href="../folge-{w["nummer"]:02d}/">Folge {w["nummer"]}: {e(w["titel"])} →</a>')
-    return kopf(f"{f['titel']} – Kopf auf Umwegen, Folge {n} | pastfive", ohne_hinweise(f["beschreibung"]), 2) + f"""
-<main class="wrap narrow">
-  <p class="zurueck"><a href="../">← Kopf auf Umwegen · alle Folgen</a></p>
-  <div class="game-head podcast-head">
-    <img src="../bilder/folge-{n:02d}.webp" alt="Cover von Folge {n}: {e(f['titel'])}" width="600" height="600">
-    <div>
-      <p class="eyebrow">Folge {n} · {dauer_text(f['dauer_sekunden'])} · {datum_text(f['_zeit'])}</p>
+        nav.append(f"""<a class="blatt weiter" href="../folge-{w['nummer']:02d}/">
+      <span><small>Nächste Folge →</small>{e(w['titel'])}</span>
+      <img src="../bilder/folge-{w['nummer']:02d}.webp" alt="" width="600" height="600" loading="lazy"></a>""")
+    kapitel_daten = e(json.dumps([[s, k["titel"]] for k, s in zip(f["kapitel"], f["_sek"])], ensure_ascii=False))
+    return kopf(f"{f['titel']} – Kopf auf Umwegen, Folge {n} | pastfive", ohne_hinweise(f["beschreibung"]), 2,
+                bild=f"folge-{n:02d}.webp") + f"""
+<main>
+<section class="pod-hero folge-hero">
+  <div class="wrap pod-hero-innen">
+    <img class="pod-cover" src="../bilder/folge-{n:02d}.webp" alt="Cover von Folge {n}: {e(f['titel'])}" width="600" height="600">
+    <div class="pod-hero-text">
+      <p class="eyebrow"><a href="../">Kopf auf Umwegen</a> · Folge {n}</p>
       <h1>{e(f['titel'])}</h1>
+      <p class="folge-daten">{dauer_text(f['dauer_sekunden'])} · {datum_text(f['_zeit'])}</p>
+      <div class="spieler" data-dauer="{int(f['dauer_sekunden'])}" data-titel="{e(f['titel'])}"
+           data-bild="../bilder/folge-{n:02d}.webp" data-kapitel="{kapitel_daten}">
+        <audio id="spieler" controls preload="none" src="{AUDIO}/{e(f['audio'])}"></audio>
+      </div>
+      <a class="mp3" href="{AUDIO}/{e(f['audio'])}" download>MP3 herunterladen ({mb(f['dateigroesse_bytes'])})</a>
     </div>
   </div>
+</section>
 
-  <div class="spieler">
-    <audio id="spieler" controls preload="none" src="{AUDIO}/{e(f['audio'])}"></audio>
-    <a class="mp3" href="{AUDIO}/{e(f['audio'])}" download>MP3 herunterladen ({mb(f['dateigroesse_bytes'])})</a>
-  </div>
-
+<div class="wrap narrow pod-teil folge-inhalt">
   <div class="lead">{absaetze}</div>
 
   <h2>Kapitel</h2>
@@ -244,9 +304,13 @@ def folgenseite(show, folgen, i):
   <h2>Quellen (Auswahl)</h2>
   <ul class="quellen">{quellen}</ul>
 """ if quellen else "") + f"""
-  <p class="note">{HINWEIS_INHALT}</p>
+  <aside class="gut-zu-wissen"><p>{HINWEIS_INHALT}</p></aside>
+</div>
+
+<div class="wrap pod-teil">
+  <nav class="blaettern" aria-label="Weitere Folgen">{''.join(nav)}</nav>
 {abo_kasten(show)}
-  <nav class="blaettern">{''.join(nav)}</nav>
+</div>
 </main>
 """ + fuss(2)
 
@@ -255,16 +319,21 @@ def startseiten_karte(show, folgen):
     neu = folgen[-1]
     return f"""<section class="section" id="podcast" style="padding-top:0">
     <div class="wrap">
-      <p class="eyebrow">Unser Podcast</p>
+      <p class="eyebrow">Unser werbefreier Podcast</p>
       <h2 style="margin-top:0">Zum Hören statt Spielen.</h2>
-      <div class="cards">
-        <a class="card" href="kopf-auf-umwegen/">
-          <img class="icon" src="kopf-auf-umwegen/bilder/show.webp" alt="">
-          <span class="chips"><span class="chip ok">✓ Werbefrei</span><span class="chip">Podcast</span><span class="chip">{len(folgen)} Folgen</span><span class="chip">Deutsch</span></span>
-          <h3>{e(show['titel'])}</h3>
-          <p>{e(show['untertitel'])}. Rund zwanzig Minuten pro Folge, zum Staunen und Lachen – für Jugendliche und alle, die neugierig geblieben sind. Neu: Folge {neu['nummer']} „{e(neu['titel'])}“.</p>
-          <span class="more">Zum Podcast →</span>
-        </a>
+      <div class="pod-karte">
+        <a class="pod-karte-bild" href="kopf-auf-umwegen/"><img src="kopf-auf-umwegen/bilder/show.webp" alt="Cover von Kopf auf Umwegen" width="600" height="600"></a>
+        <div class="pod-karte-text">
+          <span class="chips"><span class="chip ok">✓ Werbefrei</span><span class="chip">Podcast</span><span class="chip">{len(folgen)} {'Folge' if len(folgen) == 1 else 'Folgen'}</span><span class="chip">Deutsch</span></span>
+          <h3><a href="kopf-auf-umwegen/">{e(show['titel'])}</a></h3>
+          <p>{e(show['untertitel'])}. Rund zwanzig Minuten pro Folge, zum Staunen und Lachen – für Jugendliche und alle, die neugierig geblieben sind.</p>
+          <a class="pod-karte-neu" href="kopf-auf-umwegen/folge-{neu['nummer']:02d}/">
+            <img src="kopf-auf-umwegen/bilder/folge-{neu['nummer']:02d}.webp" alt="" width="600" height="600" loading="lazy">
+            <span><small>Neueste Folge · {neu['nummer']}</small>{e(neu['titel'])}</span>
+            <span class="pod-karte-play" aria-hidden="true">{PLAY}</span>
+          </a>
+          <a class="more" href="kopf-auf-umwegen/">Alle Folgen und Abo →</a>
+        </div>
       </div>
     </div>
   </section>"""
