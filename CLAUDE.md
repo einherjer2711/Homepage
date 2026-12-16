@@ -50,6 +50,14 @@ Der Besitzer ist kein Programmierer: immer **Deutsch**, einfach erklären, vor g
   Fehlerberichte/NEL, Player, Plattformen, Abo-Knöpfe) sind auf den Podcast angepasst (DE + EN).
 - **Erscheinen:** neue Folgen sonntags 07:00 (Wien). Die GitHub-Stunden-Uhr ist unzuverlässig (läuft teils nur alle paar
   Stunden) – bis der eigene Zeitgeber steht, wird der Lauf zum Termin von Hand angestoßen.
-- **Produktion (geplant, wird gerade eingerichtet):** Folgen entstehen gemeinsam mit Claude im Chat (Skript, Vertonung),
-  Claude legt Dateien ab (R2), trägt sie in die JSON ein und veröffentlicht über GitHub. Mehrere Folgen auf einmal werden
-  auf die folgenden Sonntage verteilt; ein eigener, pünktlicher Zeitgeber stößt die Veröffentlichung an.
+- **Neue Folgen (festgelegt 16.12.2026, Anleitung: `ANLEITUNG-PODCAST.md`):**
+  1. Im **Chat-Projekt** (claude.ai) entstehen Skript, MP3, Cover, Beschreibung, Shownotes, Kapitel, Quellen;
+     Dateien heißen `folge-NN.mp3`/`folge-NN.jpg`; die **Folgenliste (JSON)** kommt in Google Drive, Ordner `Potcast`.
+  2. Der Besitzer lädt MP3s + Cover selbst in R2 hoch (Bucket `pastfive-podcast`, Ordner `kopf-auf-umwegen`) –
+     Claude kann aus Drive nur ≤ 10 MB holen, der Chat kann nicht zu R2.
+  3. „Neue Folgen sind da“ → Claude (Code): Folgenliste aus Drive lesen und prüfen, Dateien auf audio.pastfive.app prüfen
+     (Größe, Dauer mit ffprobe, Cover), WebP-Cover bauen, Folgen in die JSON eintragen und auf die **nächsten freien
+     Sonntage 07:00** verteilen, Vorschau zeigen, nach Freigabe auf main.
+  4. Ein **Cloudflare-Worker mit Zeitplan** (Sonntag 07:00 Wien) stößt „Website veröffentlichen“ an
+     (GitHub-Token nur Actions write, als Worker-Geheimnis). **Noch einzurichten** – bis dahin stößt Claude den Lauf an.
+  Transkripte sollen später im Chat-Projekt mit entstehen (Wunschliste).

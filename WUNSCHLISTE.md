@@ -14,10 +14,11 @@ Ideen und Aufgaben, die vorgemerkt sind, aber noch warten können.
     Achtung: Dann ändern sich Impressum-Pflichten und ggf. Steuerthemen.
 6. **Teilen-Vorschau** (Bild + Text, wenn der Link z. B. in WhatsApp geteilt wird) – Open-Graph-Bild 1200×630.
 7. **QR-Code** zur Download-Seite (praktisch zum Weitergeben an Familie und Freunde).
-8. **Podcast: Ablauf für neue Folgen** – Produktion im Chat, Ablage auf R2 und Veröffentlichung durch Claude,
-    pünktlicher Sonntags-Zeitgeber, Verteilung mehrerer Folgen auf die nächsten Sonntage. (In Arbeit, Vorrang.)
-9. **Podcast: Transkripte** – nach dem neuen Ablauf; aus dem fertigen Skript bzw. der Vertonung, mit Zeitmarken (VTT),
-    als `podcast:transcript` im Feed und als Text auf der Folgenseite.
+8. **Podcast: Sonntags-Wecker einrichten** (Vorrang, nach dem 20.12.) – Cloudflare-Worker mit Zeitplan Sonntag 07:00 Wien,
+    stößt „Website veröffentlichen“ an; dazu GitHub-Schlüssel nur „Actions: Read and write“ für Homepage.
+    Der Ablauf für neue Folgen ist festgelegt: siehe ANLEITUNG-PODCAST.md.
+9. **Podcast: Transkripte** – am besten im Chat-Projekt aus dem Skript mit erstellen (mit Zeitmarken, VTT);
+    dann als `podcast:transcript` im Feed und als Text auf der Folgenseite. Die ersten 11 Folgen nachziehen.
 10. **Podcast: weitere Dienste** – z. B. Deezer, YouTube Music (nur Feed-Adresse einreichen). Niedrige Priorität.
 11. **DMARC-Eintrag** für pastfive.app (DNS bei Cloudflare), damit Mails von hello@pastfive.app seltener im Spam landen.
 

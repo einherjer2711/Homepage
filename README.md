@@ -24,7 +24,12 @@ Einfache HTML-Seiten ohne Baukasten: Jede Seite ist eine eigene Datei und lässt
 | `assets/download.js` | Zeigt beim Download-Knopf automatisch die aktuelle Version an |
 | `.github/workflows/pages.yml` | Veröffentlicht die Website automatisch (bei Änderungen, nach jedem Spiel-Release, stündlich als Reserve) |
 | `spiele.json` | **Liste aller Spiele** für die Automatik (Repo, APK-Name, Signatur-Fingerabdruck, Bilder). Neues Spiel = neuer Eintrag. |
+| `kopf-auf-umwegen/bilder/` | Kleine Web-Cover des Podcasts (die Seiten selbst baut die Automatik) |
+| `podcast/kopf-auf-umwegen.json` | **Podcast-Plan:** Show-Angaben und eine Zeile pro Folge (mit Erscheinungstermin) |
+| `.github/scripts/podcast.py` | Baut beim Veröffentlichen Feed, Podcast-Seiten und Startseiten-Karte |
+| `assets/podcast.js` | Player, Kapitel und „Feed kopieren“ auf den Podcast-Seiten |
 | `ANLEITUNG-WEBSITE.md` | **Schritt für Schritt: GitHub Pages, Domain, DNS, HTTPS** |
+| `ANLEITUNG-PODCAST.md` | **Schritt für Schritt: neue Podcast-Folge veröffentlichen** |
 | `WUNSCHLISTE.md` | Vorgemerkte Ideen für später |
 
 ## Feste Adressen (nicht mehr ändern, sobald die App sie verwendet!)
@@ -32,6 +37,8 @@ Einfache HTML-Seiten ohne Baukasten: Jede Seite ist eine eigene Datei und lässt
 - Tierpark Update-Datei: `https://pastfive.app/download/tierpark/version.json`
 - Tierpark App-Datei:   `https://pastfive.app/download/tierpark/Tierpark.apk`
 - Tribora App-Datei:    `https://pastfive.app/download/tribora/Tribora.apk`
+- Podcast-Feed:         `https://pastfive.app/kopf-auf-umwegen/feed.xml` (bei Apple, Spotify, Amazon, Podcast Index eingereicht)
+- Podcast-Dateien:      `https://audio.pastfive.app/kopf-auf-umwegen/folge-NN.mp3` (Cloudflare R2, nicht im Repo)
 
 Diese Dateien liegen **nicht** im Repo, sondern werden beim Veröffentlichen automatisch aus den
 Releases von `zoo-game` und `epochen-game` geholt – stündlich, mit Prüfung der App-Signatur (siehe ANLEITUNG-WEBSITE.md, Teil 3).

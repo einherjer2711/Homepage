@@ -1,5 +1,10 @@
 # Anleitung: Website online stellen
 
+> **Stand 16.12.2026:** Die **DNS-Verwaltung liegt seit 15.12.2026 bei Cloudflare** (Nameserver rayden/samara.ns.cloudflare.com).
+> Domain und E-Mail bleiben bei OVH. DNS-Einträge (auch die für GitHub und die E-Mail) werden jetzt im Cloudflare-Dashboard
+> geändert, nicht mehr in der OVH-DNS-Zone. GitHub-Einträge stehen auf „DNS only“ (graue Wolke), `audio` gehört zu R2.
+> Podcast: siehe ANLEITUNG-PODCAST.md.
+
 > **Stand 22.11.2026: Alles eingerichtet ✅** – pastfive.app ist online (OVH-DNS, GitHub Pages, HTTPS),
 > Downloads, Bilder und Update-Datei kommen automatisch aus den Spiele-Repos.
 > Die Teile 0–4 unten dienen als Nachschlagewerk. Für den Alltag siehe **„Wartung“** ganz unten.
