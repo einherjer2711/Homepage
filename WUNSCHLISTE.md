@@ -14,8 +14,18 @@ Ideen und Aufgaben, die vorgemerkt sind, aber noch warten können.
     Achtung: Dann ändern sich Impressum-Pflichten und ggf. Steuerthemen.
 6. **Teilen-Vorschau** (Bild + Text, wenn der Link z. B. in WhatsApp geteilt wird) – Open-Graph-Bild 1200×630.
 7. **QR-Code** zur Download-Seite (praktisch zum Weitergeben an Familie und Freunde).
+8. **Podcast: Ablauf für neue Folgen** – Produktion im Chat, Ablage auf R2 und Veröffentlichung durch Claude,
+    pünktlicher Sonntags-Zeitgeber, Verteilung mehrerer Folgen auf die nächsten Sonntage. (In Arbeit, Vorrang.)
+9. **Podcast: Transkripte** – nach dem neuen Ablauf; aus dem fertigen Skript bzw. der Vertonung, mit Zeitmarken (VTT),
+    als `podcast:transcript` im Feed und als Text auf der Folgenseite.
+10. **Podcast: weitere Dienste** – z. B. Deezer, YouTube Music (nur Feed-Adresse einreichen). Niedrige Priorität.
+11. **DMARC-Eintrag** für pastfive.app (DNS bei Cloudflare), damit Mails von hello@pastfive.app seltener im Spam landen.
 
 ## Erledigt
+
+- Podcast „Kopf auf Umwegen“ (16.12.2026): eigener Bereich mit Player, Feed, Impressum/Datenschutz ergänzt,
+  eingereicht bei Podcast Index, Spotify, Amazon Music und Apple Podcasts; DNS zu Cloudflare, Dateien auf R2.
+  Startseite und alle Seiten mit einheitlichen Schriftgrößen (Stufen in style.css unter :root).
 
 - Sofort-Anstoß: Spiele-Releases starten „Website veröffentlichen“ selbst (Schlüssel HOMEPAGE_TOKEN), die Stunden-Uhr bleibt als Reserve.
 
