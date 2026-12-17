@@ -98,6 +98,12 @@ jobs:
           PODCAST_DATEIEN_PRUEFEN: '1'
         run: python3 .github/scripts/podcast.py _site
 
+      - name: Seitenliste für Suchmaschinen (sitemap.xml)
+        # Eine Zugabe: Klappt das nicht, erscheint die Website trotzdem (nur ohne neue sitemap.xml).
+        if: steps.apps.outputs.skip != 'true'
+        continue-on-error: true
+        run: python3 .github/scripts/sitemap.py _site
+
       - name: Spiele holen und prüfen (APK, version.json)
         if: steps.apps.outputs.skip != 'true' && steps.apps.outputs.have == 'true'
         env:
