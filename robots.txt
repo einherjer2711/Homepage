@@ -1,0 +1,5 @@
+# pastfive.app – alle Seiten dürfen gelesen werden.
+User-agent: *
+Allow: /
+
+Sitemap: https://pastfive.app/sitemap.xml
