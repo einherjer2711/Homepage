@@ -14,16 +14,15 @@ Ideen und Aufgaben, die vorgemerkt sind, aber noch warten können.
     Achtung: Dann ändern sich Impressum-Pflichten und ggf. Steuerthemen.
 6. **Teilen-Vorschau** (Bild + Text, wenn der Link z. B. in WhatsApp geteilt wird) – Open-Graph-Bild 1200×630.
 7. **QR-Code** zur Download-Seite (praktisch zum Weitergeben an Familie und Freunde).
-8. **Podcast: Sonntags-Wecker einrichten** (Vorrang, nach dem 20.12.) – Cloudflare-Worker mit Zeitplan Sonntag 07:00 Wien,
-    stößt „Website veröffentlichen“ an; dazu GitHub-Schlüssel nur „Actions: Read and write“ für Homepage.
-    Der Ablauf für neue Folgen ist festgelegt: siehe ANLEITUNG-PODCAST.md.
-9. **Podcast: Transkripte** – am besten im Chat-Projekt aus dem Skript mit erstellen (mit Zeitmarken, VTT);
+8. **Podcast: Transkripte** – am besten im Chat-Projekt aus dem Skript mit erstellen (mit Zeitmarken, VTT);
     dann als `podcast:transcript` im Feed und als Text auf der Folgenseite. Die ersten 11 Folgen nachziehen.
-10. **Podcast: weitere Dienste** – z. B. Deezer, YouTube Music (nur Feed-Adresse einreichen). Niedrige Priorität.
-11. **DMARC-Eintrag** für pastfive.app (DNS bei Cloudflare), damit Mails von hello@pastfive.app seltener im Spam landen.
+9. **Podcast: weitere Dienste** – z. B. Deezer, YouTube Music (nur Feed-Adresse einreichen). Niedrige Priorität.
+10. **DMARC-Eintrag** für pastfive.app (DNS bei Cloudflare), damit Mails von hello@pastfive.app seltener im Spam landen.
 
 ## Erledigt
 
+- Podcast: Sonntags-Wecker (21.12.2026) – Cloudflare-Worker `pastfive-sonntag` startet sonntags 07:01 Wien
+  „Website veröffentlichen“; Abo-Knöpfe Apple, Spotify, Amazon Music live; Gesamtprüfung bei allen Diensten bestanden.
 - Podcast „Kopf auf Umwegen“ (16.12.2026): eigener Bereich mit Player, Feed, Impressum/Datenschutz ergänzt,
   eingereicht bei Podcast Index, Spotify, Amazon Music und Apple Podcasts; DNS zu Cloudflare, Dateien auf R2.
   Startseite und alle Seiten mit einheitlichen Schriftgrößen (Stufen in style.css unter :root).

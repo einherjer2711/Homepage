@@ -49,7 +49,7 @@ Der Besitzer ist kein Programmierer: immer **Deutsch**, einfach erklären, vor g
 - **Recht:** Impressum (Grundlegende Richtung + Hinweis zu den Inhalten) und Datenschutz (Abschnitt 3: R2/Cloudflare,
   Fehlerberichte/NEL, Player, Plattformen, Abo-Knöpfe) sind auf den Podcast angepasst (DE + EN).
 - **Erscheinen:** neue Folgen sonntags 07:00 (Wien). Die GitHub-Stunden-Uhr ist unzuverlässig (läuft teils nur alle paar
-  Stunden) – bis der eigene Zeitgeber steht, wird der Lauf zum Termin von Hand angestoßen.
+  Stunden) – darum stößt seit 21.12.2026 der Cloudflare-Worker `pastfive-sonntag` den Lauf an (siehe Punkt 4 unten).
 - **Neue Folgen (festgelegt 16.12.2026, Anleitung: `ANLEITUNG-PODCAST.md`):**
   1. Im **Chat-Projekt** (claude.ai) entstehen Skript, MP3, Cover, Beschreibung, Shownotes, Kapitel, Quellen;
      Dateien heißen `folge-NN.mp3`/`folge-NN.jpg`; die **Folgenliste (JSON)** kommt in Google Drive, Ordner `Potcast`.
@@ -58,6 +58,8 @@ Der Besitzer ist kein Programmierer: immer **Deutsch**, einfach erklären, vor g
   3. „Neue Folgen sind da“ → Claude (Code): Folgenliste aus Drive lesen und prüfen, Dateien auf audio.pastfive.app prüfen
      (Größe, Dauer mit ffprobe, Cover), WebP-Cover bauen, Folgen in die JSON eintragen und auf die **nächsten freien
      Sonntage 07:00** verteilen, Vorschau zeigen, nach Freigabe auf main.
-  4. Ein **Cloudflare-Worker mit Zeitplan** (Sonntag 07:00 Wien) stößt „Website veröffentlichen“ an
-     (GitHub-Token nur Actions write, als Worker-Geheimnis). **Noch einzurichten** – bis dahin stößt Claude den Lauf an.
+  4. Der **Cloudflare-Worker `pastfive-sonntag`** (seit 21.12.2026) stößt „Website veröffentlichen“ an:
+     Cron `1 5 * * SUN` und `1 6 * * SUN` (UTC, eins davon ist immer 07:01 Wien), GitHub-Token „Sonntags-Zeitgeber
+     (Cloudflare)“ nur Repo Homepage + Actions write, als Worker-Geheimnis `GITHUB_TOKEN` (läuft ca. 20.12.2027 ab).
+     Kopie des Codes: `podcast/cloudflare-sonntags-zeitgeber.js`. Folgen daher immer auf Sonntag 07:00 terminieren.
   Transkripte sollen später im Chat-Projekt mit entstehen (Wunschliste).

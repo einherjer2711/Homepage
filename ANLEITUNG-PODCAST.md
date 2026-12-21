@@ -48,23 +48,30 @@ Beschreibungen und Shownotes werden **unverändert** übernommen. Titel im Feed 
 
 ## 4. Erscheinen (automatisch)
 
-- Jeden **Sonntag um 07:00** stößt ein **Wecker bei Cloudflare** „Website veröffentlichen“ an.
+- Jeden **Sonntag um 07:01** stößt der **Wecker bei Cloudflare** (Worker `pastfive-sonntag`) „Website veröffentlichen“ an.
   Die fällige Folge erscheint dann auf pastfive.app und im Feed – vorher prüft der Ablauf noch einmal, ob die MP3
   vollständig auf R2 liegt (sonst geht nichts online).
 - Apple Podcasts, Spotify, Amazon Music und AntennaPod holen neue Folgen selbst aus dem Feed (Minuten bis Stunden).
 - **Notfall:** Ist eine Folge nicht erschienen → github.com → Repo **Homepage** → **Actions** →
   **„Website veröffentlichen“** → **Run workflow**.
 
-> Bis der Cloudflare-Wecker eingerichtet ist, stößt Claude den Lauf zum Termin an (oder du per „Run workflow“).
+> Der Wecker läuft seit 21.12.2026 (erster echter Einsatz 27.12.). Er startet sonntags zweimal, um 05:01 und 06:01 UTC –
+> einer davon ist immer 07:01 bei uns (Sommer- bzw. Winterzeit); ein Lauf ohne fällige Folge ändert nichts.
+> Das Programm steht zum Nachlesen in `podcast/cloudflare-sonntags-zeitgeber.js`.
 
 ---
 
-## Einmalig einzurichten (Stand: noch offen)
+## Einmalig eingerichtet (21.12.2026)
 
-- [ ] **GitHub-Schlüssel** nur für „Website veröffentlichen anstoßen“ (Fine-grained Token, nur Repo Homepage,
-      „Actions: Read and write“) – legst du an.
-- [ ] **Sonntags-Wecker** bei Cloudflare (Worker mit Zeitplan Sonntag 07:00 Wien), Schlüssel dort als Geheimnis
-      eintragen – Claude führt dich Schritt für Schritt durch.
+- [x] **GitHub-Schlüssel** „Sonntags-Zeitgeber (Cloudflare)“: Fine-grained Token, nur Repo Homepage,
+      „Actions: Read and write“, gültig etwa ein Jahr (**rechtzeitig erneuern**, Erinnerung ist gesetzt).
+- [x] **Sonntags-Wecker** bei Cloudflare: Workers & Pages → `pastfive-sonntag`; Schlüssel als Geheimnis `GITHUB_TOKEN`,
+      Cron-Trigger `1 5 * * SUN` und `1 6 * * SUN`.
+
+**Schlüssel erneuern:** GitHub → Profilbild → Settings → Developer settings → Personal access tokens →
+Fine-grained tokens → „Sonntags-Zeitgeber (Cloudflare)“ → **Regenerate token** → neuen Schlüssel kopieren →
+Cloudflare → Workers & Pages → `pastfive-sonntag` → Settings → Variables and Secrets → `GITHUB_TOKEN` → bearbeiten,
+einfügen, speichern.
 
 ## Wichtige Adressen (nie ändern)
 
