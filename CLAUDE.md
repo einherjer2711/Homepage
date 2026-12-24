@@ -63,3 +63,10 @@ Der Besitzer ist kein Programmierer: immer **Deutsch**, einfach erklären, vor g
      (Cloudflare)“ nur Repo Homepage + Actions write, als Worker-Geheimnis `GITHUB_TOKEN` (läuft ca. 20.12.2027 ab).
      Kopie des Codes: `podcast/cloudflare-sonntags-zeitgeber.js`. Folgen daher immer auf Sonntag 07:00 terminieren.
   Transkripte sollen später im Chat-Projekt mit entstehen (Wunschliste).
+
+## Sicherungen
+- **Geburtstagskarte „Candlelight“ (Nov. 2026):** private, versteckte Geburtstagsseite mit Kerze, Spieluhr-Musik, Brief,
+  Kuvert und Countdown; war 26.11.–23.12.2026 online, dann entfernt. Wiederherstellen aus dem Verlauf:
+  `git show abc9315 --stat` bzw. `git checkout abc9315 -- fuer-dich-brwzkk` (Ordner nie wieder unter diesem Namen veröffentlichen,
+  für einen neuen Anlass neuen zufälligen Namen wählen). Druckvorlagen mit QR-Code (A6, A4, Faltkarten) nur in der
+  ZIP-Sicherung des Besitzers („Sicherung-Geburtstagskarte-2026.zip“) und in der privaten Vorschau auf claude.ai.
